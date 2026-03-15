@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>求职MBTI人格测试</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div id="app">
+        <div id="home-page" class="page active">
+            <div class="card">
+                <h1>求职MBTI人格测试</h1>
+                <p class="subtitle">测试你的性格最适合什么职业</p>
+                <button id="start-btn" class="btn primary-btn">开始测试</button>
+            </div>
+        </div>
+
+        <div id="quiz-page" class="page">
+            <div class="card">
+                <div class="progress-container">
+                    <div class="progress-text" id="progress-text">第 1 题 / 共 20 题</div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progress-fill"></div>
+                    </div>
+                </div>
+                <h2 id="question-text" class="question-text">问题加载中...</h2>
+                <div class="options">
+                    <button class="btn option-btn" id="option-a">A. 选项A</button>
+                    <button class="btn option-btn" id="option-b">B. 选项B</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="result-page" class="page">
+            <div class="card result-card">
+                <h2>你的MBTI人格类型是</h2>
+                <div class="mbti-type" id="mbti-type">INTJ</div>
+                <div class="mbti-title" id="mbti-title">建筑师</div>
+                
+                <div class="result-section">
+                    <h3>🧠 人格特点分析</h3>
+                    <p id="traits-text">特点描述...</p>
+                </div>
+                
+                <div class="result-section">
+                    <h3>💼 适合的职业类型</h3>
+                    <p id="careers-text">职业描述...</p>
+                </div>
+                
+                <div class="result-section">
+                    <h3>💡 求职建议</h3>
+                    <p id="advice-text">建议描述...</p>
+                </div>
+
+                <button id="restart-btn" class="btn secondary-btn">重新测试</button>
+            </div>
+
+            <div class="card promo-card">
+                <h3>🔥 你的性格决定潜力，但糟糕的简历正掩盖你的光芒！</h3>
+                <p>传统的流水账简历根本无法展现你独有的人格优势。<br><br>👉 我用 AI 架构了一款纯本地运行的【简历降维打击神器】，一键将你的经历重构成大厂 STAR 法则语料，完美匹配目标岗位 JD！</p>
+                <a href="https://m.tb.cn/h.i4W0H67?tk=8hB5UxraU59" target="_blank" class="btn promo-btn">🚀 点击前往闲鱼获取专属求职外挂 (前10名特惠)</a>
+            </div>
+        </div>
+    </div>
+    <script src="./script.js"></script>
+</body>
+</html>
